@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Millennial Assets & Properties Limited</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html"> <img class="logo" src="images/Millennial Asset.jpg" alt=""></a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="referral.html">Referral</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Property Gallery</h1>
+            <p>Explore our collection of premium properties</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="houses">Houses</button>
+                <button class="filter-btn" data-filter="apartments">Apartments</button>
+                <button class="filter-btn" data-filter="villas">Villas</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="houses">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Luxury House">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Luxury House in East Legon</h3>
+                            <p>4 Bedrooms, 3 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="apartments">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Modern Apartment">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Modern Apartment</h3>
+                            <p>3 Bedrooms, 2 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="villas">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Luxury Villa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Luxury Villa</h3>
+                            <p>5 Bedrooms, 4 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="houses">
+                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Executive Home">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Executive Home</h3>
+                            <p>4 Bedrooms, 3 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Office Space">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Office Space</h3>
+                            <p>Prime Commercial Location</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="apartments">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Penthouse">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Penthouse</h3>
+                            <p>3 Bedrooms, 3 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="villas">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Beach Villa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Beach Villa</h3>
+                            <p>4 Bedrooms, 3 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="houses">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Modern House">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Modern House</h3>
+                            <p>3 Bedrooms, 2 Bathrooms</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1486406146922-c6dd658d4b89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Retail Space">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Retail Space</h3>
+                            <p>High Foot Traffic Area</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox">&times;</span>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Millennial Assets & Properties</h3>
+                    <p>Your trusted partner for premium real estate in Accra, Ghana.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +233 246 789 903</p>
+                    <p><i class="fas fa-envelope"></i> zgray@fmap.com.gh</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Botwe, Accra, Ghana</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Millennial Assets & Properties Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/233246789903" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

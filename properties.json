@@ -1,0 +1,136 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "title": "Luxury Villa in East Legon",
+      "location": "East Legon, Accra",
+      "price": 450000,
+      "status": "completed",
+      "progress": 100,
+      "type": "sale",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "A stunning luxury villa in the heart of East Legon with modern amenities and exquisite finishes.",
+      "features": {
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "area": "3500 sqft"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Modern Apartment in Airport Residential",
+      "location": "Airport Residential, Accra",
+      "price": 2500,
+      "status": "ongoing",
+      "progress": 70,
+      "type": "rent",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "A modern apartment in a prime location with state-of-the-art facilities and stunning city views.",
+      "features": {
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "area": "2100 sqft"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Townhouse in Cantonments",
+      "location": "Cantonments, Accra",
+      "price": 320000,
+      "status": "completed",
+      "progress": 100,
+      "type": "sale",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "A beautifully designed townhouse in the serene Cantonments area with modern architecture.",
+      "features": {
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "area": "2800 sqft"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Executive Home in Ridge",
+      "location": "Ridge, Accra",
+      "price": 680000,
+      "status": "ongoing",
+      "progress": 85,
+      "type": "sale",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "An executive home in the prestigious Ridge area with luxury finishes and ample space.",
+      "features": {
+        "bedrooms": 5,
+        "bathrooms": 4,
+        "area": "4500 sqft"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Apartment in Labone",
+      "location": "Labone, Accra",
+      "price": 1800,
+      "status": "completed",
+      "progress": 100,
+      "type": "rent",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "A cozy apartment in the vibrant Labone area with easy access to amenities.",
+      "features": {
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "area": "1800 sqft"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Duplex in Osu",
+      "location": "Osu, Accra",
+      "price": 550000,
+      "status": "ongoing",
+      "progress": 60,
+      "type": "sale",
+      "images": {
+        "exterior": ["https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"],
+        "interior": [
+          "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80"
+        ]
+      },
+      "description": "A modern duplex in the bustling Osu area with contemporary design and finishes.",
+      "features": {
+        "bedrooms": 4,
+        "bathrooms": 3.5,
+        "area": "3800 sqft"
+      }
+    }
+  ]
+}
